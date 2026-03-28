@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Alumni Registration - DANPSS</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+<div class="container">
+
+<a class="navbar-brand" href="#">DANPSS</a>
+
+<div>
+
+<a class="btn btn-outline-light me-2" href="alumni_register.html">Alumni Register</a>
+
+<a class="btn btn-outline-light me-2" href="student_profile.jsp">Student Profile</a>
+
+<a class="btn btn-outline-light" href="job_post.html">Post Job</a>
+
+</div>
+
+</div>
+
+</nav>
+
+
+<!-- FORM SECTION -->
+
+<div class="container mt-5 fade-in">
+<div class="card shadow p-4">
+
+<h2 class="text-center mb-4">Alumni Registration</h2>
+
+<form action="AlumniRegisterServlet" method="post" onsubmit="return validateAlumni()">
+<div class="mb-3">
+<label class="form-label">Name</label>
+<input type="text" id="name" name="name" class="form-control" placeholder="Enter your name" required>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Email</label>
+<input type="email" id="email" name="email" class="form-control" placeholder="Enter your email" required>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Graduation Year</label>
+<input type="number" id="year" name="graduation_year" class="form-control" placeholder="Enter graduation year">
+</div>
+
+<div class="mb-3">
+<label class="form-label">Company</label>
+<input type="text" id="company" name="company" class="form-control" placeholder="Current company">
+</div>
+
+<div class="mb-3">
+<label class="form-label">Job Role</label>
+<input type="text" id="role" name="job_role" class="form-control" placeholder="Your role">
+</div>
+
+<div class="text-center">
+
+<button type="submit" class="btn btn-primary px-4">Register</button>
+
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+
+<!-- FOOTER -->
+
+<footer class="bg-dark text-white text-center p-3 mt-5">
+
+<p>© 2026 Digital Alumni Networking & Placement Support System</p>
+
+</footer>
+
+
+<!-- JS VALIDATION -->
+
+<script src="validation.js"></script>
+
+</body>
+
+</html>

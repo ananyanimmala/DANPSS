@@ -1,0 +1,411 @@
+/* GLOBAL */
+
+body{
+    font-family:'Segoe UI', Arial, sans-serif;
+    margin:0;
+    background:#f4f6fb;
+    color:#333;
+}
+
+
+/* NAVBAR */
+
+.navbar{
+    background:#0f172a !important;
+    padding:15px 0;
+}
+
+.navbar-brand{
+    font-size:22px;
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+.navbar-nav .nav-link{
+    color:white !important;
+    margin-left:15px;
+    font-weight:500;
+    transition:all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover{
+    color:#38bdf8 !important;
+    transform:translateY(-1px);
+}
+
+
+/* HERO SECTION */
+
+.hero-section{
+    padding:100px 0;
+    background:linear-gradient(135deg,#e0e7ff,#eef2ff);
+    animation:fadeInUp 0.8s ease;
+}
+
+.hero-title{
+    font-size:42px;
+    font-weight:700;
+    color:#1e293b;
+    margin-bottom:20px;
+}
+
+.hero-text{
+    font-size:18px;
+    color:#475569;
+    margin-bottom:30px;
+}
+
+.hero-section img{
+    max-width:100%;
+    animation:floatImage 3s ease-in-out infinite;
+}
+
+
+/* BUTTONS */
+
+.btn{
+    transition:all 0.3s ease;
+    border-radius:10px;
+    font-weight:600;
+}
+
+.btn:hover{
+    transform:scale(1.03);
+    box-shadow:0 8px 18px rgba(0,0,0,0.12);
+}
+
+.btn-primary{
+    background:#2563eb;
+    border:none;
+    padding:10px 25px;
+}
+
+.btn-primary:hover{
+    background:#1e40af;
+}
+
+.btn-outline-primary{
+    border:2px solid #2563eb;
+    color:#2563eb;
+}
+
+.btn-outline-primary:hover{
+    background:#2563eb;
+    color:white;
+}
+
+
+/* FEATURES */
+
+.features-section{
+    padding:70px 0;
+    background:white;
+}
+
+.feature-box{
+    background:white;
+    padding:30px;
+    border-radius:16px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+    transition:all 0.3s ease;
+    height:100%;
+    animation:fadeInUp 0.8s ease;
+}
+
+.feature-box:hover{
+    transform:translateY(-8px);
+    box-shadow:0 14px 30px rgba(0,0,0,0.14);
+}
+
+.feature-box h4{
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+
+/* COMMON CARDS */
+
+.card{
+    border:none;
+    border-radius:16px;
+    box-shadow:0 8px 22px rgba(0,0,0,0.08);
+    transition:all 0.3s ease;
+}
+
+.card:hover{
+    transform:translateY(-4px);
+}
+
+.card h4{
+    font-weight:700;
+    color:#1e293b;
+}
+
+.card p{
+    color:#475569;
+}
+
+
+/* DASHBOARD COUNT CARDS */
+
+.dashboard-card{
+    padding:30px;
+    border-radius:16px;
+    box-shadow:0 8px 24px rgba(0,0,0,0.10);
+    transition:all 0.3s ease;
+    animation:fadeInUp 0.8s ease;
+}
+
+.dashboard-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 16px 30px rgba(0,0,0,0.15);
+}
+
+.dashboard-card h2{
+    font-size:40px;
+    font-weight:bold;
+}
+
+.dashboard-card h4{
+    margin-bottom:10px;
+}
+
+
+/* DASHBOARD WELCOME BANNERS */
+
+.welcome-banner{
+    border-radius:20px;
+    color:white;
+    box-shadow:0 10px 25px rgba(0,0,0,0.12);
+    animation:fadeInUp 0.8s ease;
+}
+
+.student-banner{
+    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+}
+
+.alumni-banner{
+    background:linear-gradient(135deg,#16a34a,#15803d);
+}
+
+.placement-banner{
+    background:linear-gradient(135deg,#7c3aed,#5b21b6);
+}
+
+
+/* QUICK ACTION CARDS */
+
+.quick-card{
+    border:none;
+    border-radius:18px;
+    box-shadow:0 8px 24px rgba(0,0,0,0.08);
+    transition:all 0.3s ease;
+    background:white;
+    animation:fadeInUp 0.8s ease;
+}
+
+.quick-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 14px 28px rgba(0,0,0,0.14);
+}
+
+.quick-card-blue{
+    border-top:6px solid #2563eb;
+}
+
+.quick-card-green{
+    border-top:6px solid #16a34a;
+}
+
+.quick-card-yellow{
+    border-top:6px solid #eab308;
+}
+
+.quick-card-dark{
+    border-top:6px solid #111827;
+}
+
+.dashboard-icon{
+    font-size:42px;
+    margin-bottom:15px;
+    color:#1e293b;
+    transition:transform 0.3s ease;
+}
+
+.quick-card:hover .dashboard-icon{
+    transform:scale(1.1);
+}
+
+.quick-card h4{
+    font-weight:700;
+    margin-bottom:10px;
+    color:#1e293b;
+}
+
+.quick-card p{
+    color:#64748b;
+    min-height:48px;
+}
+
+
+/* STATS SECTION */
+
+.stats-section{
+    padding:60px 0;
+    background:#1e293b;
+    color:white;
+}
+
+.stats-section h3{
+    font-size:34px;
+    font-weight:700;
+}
+
+.stats-section p{
+    font-size:16px;
+}
+
+
+/* FORMS */
+
+.container-form{
+    max-width:650px;
+    margin:auto;
+    margin-top:60px;
+    background:white;
+    padding:40px;
+    border-radius:16px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+.container-form h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#1e293b;
+}
+
+
+/* INPUTS */
+
+input, textarea, select{
+    width:100%;
+    padding:10px;
+    border-radius:10px;
+    border:1px solid #ccc;
+    margin-bottom:15px;
+    transition:all 0.3s ease;
+}
+
+input:focus, textarea:focus, select:focus{
+    border-color:#2563eb;
+    outline:none;
+    box-shadow:0 0 8px rgba(37,99,235,0.35);
+    transform:scale(1.01);
+}
+
+
+/* LABELS */
+
+label{
+    font-weight:600;
+    margin-bottom:5px;
+    display:block;
+}
+
+
+/* TABLES */
+
+table{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+}
+
+.table th{
+    background:#1e293b;
+    color:white;
+    vertical-align:middle;
+}
+
+.table td{
+    vertical-align:middle;
+}
+
+
+/* FOOTER */
+
+.footer{
+    background:#0f172a;
+    color:white;
+    padding:20px;
+    text-align:center;
+    margin-top:60px;
+}
+
+.footer p{
+    margin:0;
+    font-size:14px;
+}
+
+
+/* CHART */
+
+canvas{
+    max-width:100%;
+}
+
+
+/* ANIMATIONS */
+
+.fade-in{
+    animation:fadeInUp 0.8s ease;
+}
+
+@keyframes fadeInUp{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes floatImage{
+    0%{
+        transform:translateY(0px);
+    }
+    50%{
+        transform:translateY(-8px);
+    }
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .hero-title{
+        font-size:32px;
+    }
+
+    .hero-text{
+        font-size:16px;
+    }
+
+    .navbar-nav{
+        text-align:center;
+    }
+
+    .feature-box{
+        margin-bottom:20px;
+    }
+
+    .dashboard-card h2{
+        font-size:32px;
+    }
+}

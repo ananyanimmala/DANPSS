@@ -1,0 +1,73 @@
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee
+         http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+         version="3.1">
+
+    <display-name>DANPSS</display-name>
+
+    <servlet>
+        <servlet-name>AlumniRegisterServlet</servlet-name>
+        <servlet-class>com.danpss.servlet.AlumniRegisterServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>AlumniRegisterServlet</servlet-name>
+        <url-pattern>/AlumniRegisterServlet</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>StudentProfileServlet</servlet-name>
+        <servlet-class>com.danpss.servlet.StudentProfileServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>StudentProfileServlet</servlet-name>
+        <url-pattern>/StudentProfileServlet</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>JobPostServlet</servlet-name>
+        <servlet-class>com.danpss.servlet.JobPostServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>JobPostServlet</servlet-name>
+        <url-pattern>/JobPostServlet</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ApplyJobServlet</servlet-name>
+        <servlet-class>com.danpss.servlet.ApplyJobServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>ApplyJobServlet</servlet-name>
+        <url-pattern>/ApplyJobServlet</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>RoleRedirectServlet</servlet-name>
+        <servlet-class>com.danpss.servlet.RoleRedirectServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>RoleRedirectServlet</servlet-name>
+        <url-pattern>/RoleRedirectServlet</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>LogOutServlet</servlet-name>
+        <servlet-class>com.danpss.servlet.LogOutServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>LogOutServlet</servlet-name>
+        <url-pattern>/LogOutServlet</url-pattern>
+    </servlet-mapping>
+
+    <welcome-file-list>
+        <welcome-file>index.html</welcome-file>
+    </welcome-file-list>
+
+</web-app>

@@ -1,0 +1,12 @@
+*.class
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
+target/
+build/
+out/
+bin/
+temp/
